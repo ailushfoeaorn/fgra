@@ -113,6 +113,7 @@
 - [liangxi-skills](https://github.com/1sh1ro/liangxi-skills) - 从公开可见的 X 内容与交易复盘中提炼凉兮的结构判断、风险习惯与中文交易表达，形成可复用的交易方法论视角。
 - [鲁迅的思维框架与反讽笔法](https://github.com/youaifuou/luxun-skill) - 蒸馏自鲁迅全集 305 篇及许寿裳年谱，提炼其撕假面的反讽笔法、"瞒和骗"批判框架与冷彻表达视角。
 - [毛泽东.skill](https://github.com/wwwaapplleecu-source/mao-skill) - 基于公开著作提炼毛泽东的思想框架与方法论视角。
+- [Maoxuan Product Agent](https://github.com/atdy/maoxuan-product-agent) - 从《实践论》《矛盾论》及《毛泽东选集》第一卷相关篇目中蒸馏事实判断、核心阻塞、阶段分析与实践验证方法，转译为面向中国大陆互联网产品工作的中文决策 Agent。
 - [毛选.skill](https://github.com/leezythu/maoxuan-skill) - 提炼《毛选》中的矛盾分析、根据地思维与战略判断框架，形成可复用的方法论视角。
 - [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) - 提炼 MrBeast 的内容选题、包装与观众留存方法，形成可复用的创作打法。
 - [芒格.skill](https://github.com/alchaincyf/munger-skill) - 提炼查理·芒格的跨学科心智模型与决策启发式，形成可复用的方法论框架。
